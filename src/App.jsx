@@ -1,5 +1,4 @@
 import Navbar from './components/Navbar'
-import HeroSection from './components/HeroSection'
 import AboutSection from './components/AboutSection'
 import ProductsSection from './components/ProductsSection'
 import LeadershipSection from './components/LeadershipSection'
@@ -14,7 +13,6 @@ function App() {
     <div className="min-h-screen">
       <Navbar />
       <main>
-        <HeroSection />
         <section className="relative w-full h-[40vh] sm:h-[50vh] overflow-hidden bg-black">
           <img
             src="/assets/zuma_rock_pic.jpg"
@@ -29,6 +27,13 @@ function App() {
           </div>
         </section>
         <AboutSection />
+        <section className="relative w-full h-[50vh] sm:h-[60vh] overflow-hidden bg-black">
+          <img
+            src="/assets/extracted_p4_0.jpeg"
+            alt="Ecore operations"
+            className="w-full h-full object-cover"
+          />
+        </section>
         <ProductsSection />
         <LeadershipSection />
         <SustainabilitySection />

@@ -41,7 +41,7 @@ export default function InvestmentSection() {
               visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
             }`}
           >
-            <p className="text-gray-600 text-xs sm:text-sm leading-relaxed">
+            <p className="text-gray-600 text-xs sm:text-[14.5px] leading-relaxed">
               Investment in our company have tremendous advantages. We have a well-structured
               business model open to partnerships and investors globally with good return on
               investment (ROI). We secured high grade critical mineral assets to supply the
@@ -59,7 +59,7 @@ export default function InvestmentSection() {
           >
             <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl aspect-[4/3] bg-gray-200 border border-white">
               <img
-                src="/assets/extracted_p5_0.jpeg"
+                src="/assets/standing%20(1).jpg"
                 alt="Ecore investment opportunity"
                 className="w-full h-full object-cover"
               />

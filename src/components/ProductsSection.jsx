@@ -142,7 +142,7 @@ export default function ProductsSection() {
           ))}
         </div>
 
-        {/* Lugbe Project Feature */}
+        {/* Kuje Project Feature */}
         <div
           className={`mt-12 sm:mt-16 relative rounded-2xl sm:rounded-3xl overflow-hidden transition-all duration-700 delay-300 ${
             visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
@@ -161,7 +161,7 @@ export default function ProductsSection() {
                   </span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl lg:text-4xl font-black text-white mb-3 sm:mb-4">
-                  The Lugbe Project
+                  The Kuje Project
                 </h3>
                 <p className="text-white/70 text-xs sm:text-sm leading-relaxed mb-6 max-w-xl">
                   Lies within the eastern boundaries of Abuja, Federal Capital Territory. The project spans a contiguous 600,000 hectares (~6 sq km) with distinct near-surface Lithium mineralization scale potential.

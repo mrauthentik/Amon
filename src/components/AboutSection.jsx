@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { ArrowUpRight, ArrowUpLeft, Sparkles } from 'lucide-react'
+import { ArrowUpLeft, Sparkles } from 'lucide-react'
 
 export default function AboutSection() {
   const [visible, setVisible] = useState(false)
@@ -40,27 +40,6 @@ export default function AboutSection() {
             </h2>
           </div>
 
-          {/* Action buttons top-right */}
-          <div
-            className={`flex flex-wrap items-center gap-3 pt-1 transition-all duration-700 delay-200 ${
-              visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
-            }`}
-          >
-            <a
-              href="#products"
-              className="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-white border border-gray-300 text-[10px] sm:text-[10.5px] font-bold tracking-[0.14em] text-black uppercase transition-all duration-300 hover:border-black hover:shadow-sm"
-            >
-              <span>DISCOVER MORE</span>
-              <ArrowUpRight className="w-3.5 h-3.5 text-gray-500" />
-            </a>
-            <a
-              href="#contact"
-              className="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-black text-[10px] sm:text-[10.5px] font-bold tracking-[0.14em] text-white uppercase transition-all duration-300 hover:bg-[#1a1a1a] hover:shadow-lg"
-            >
-              <span>LEARN MORE</span>
-              <ArrowUpRight className="w-3.5 h-3.5 text-[#D4AF37]" />
-            </a>
-          </div>
         </div>
 
         {/* Content & Image Grid */}
@@ -133,7 +112,7 @@ export default function AboutSection() {
               </div>
               <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl aspect-[4/3] bg-gray-200 border border-white">
                 <img
-                  src="/assets/standing%20(2).jpg"
+                  src="/assets/extracted_p4_1.jpeg"
                   alt="Ecore representatives standing outside a building"
                   className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
                 />
@@ -207,7 +186,7 @@ export default function AboutSection() {
                 <p>
                   Ecore is focused to acquiring, developing and commercialization of mine
                   assets across West Africa. Currently, we have a tentative agreement with
-                  our partner DAROO limited to develop Lugbe project for the production of
+                  our partner DAROO limited to develop Kuje project for the production of
                   lithium concentrates for global market.
                 </p>
               </div>

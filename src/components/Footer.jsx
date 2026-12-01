@@ -119,10 +119,10 @@ export default function Footer() {
               <span className="text-gray-500 font-normal">Phone:</span> +234(0) 803 155 8383 &nbsp;|&nbsp; +234(0) 813 050 0053
             </p>
             <p className="text-[11px] sm:text-xs text-gray-400 mb-1.5">
-              <span className="text-gray-500">Asset Corridor:</span> Central Nigeria Lithium Belt & Lugbe
+              <span className="text-gray-500">Asset Corridor:</span> Central Nigeria Lithium Belt & Kuje
             </p>
             <p className="text-sm sm:text-base font-bold text-[#D4AF37]">
-              <span className="text-gray-400 font-normal text-[11px] sm:text-xs uppercase tracking-wider">Partner:</span> DAROO Limited (Lugbe Project)
+              <span className="text-gray-400 font-normal text-[11px] sm:text-xs uppercase tracking-wider">Partner:</span> DAROO Limited (Kuje Project)
             </p>
           </div>
 

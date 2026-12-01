@@ -60,7 +60,7 @@ export default function SustainabilitySection() {
           <div className="lg:col-span-5">
             <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl aspect-[4/3] bg-gray-200 border border-white">
               <img
-                src="/assets/standing%20(1).jpg"
+                src="/assets/tractor%20(2).jpg"
                 alt="Ecore sustainability"
                 className="w-full h-full object-cover object-top"
               />

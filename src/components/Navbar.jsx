@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import { Menu, X } from 'lucide-react'
 
 const navLinks = [
-  { label: 'Home', href: '#hero' },
+  { label: 'Home', href: '#about' },
   { label: 'About Us', href: '#about' },
   { label: 'Products', href: '#products' },
   { label: 'Leadership', href: '#leadership' },
@@ -35,7 +35,7 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* Logo - Reduced size */}
-        <a href="#hero" className="flex items-center gap-3 group">
+        <a href="#about" className="flex items-center gap-3 group">
           <img
             src="/assets/ecore_logo_white.png"
             alt="Ecore Logo"

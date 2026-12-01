@@ -66,7 +66,7 @@ export default function StatsSection() {
               metric: '600,000',
               unit: 'Hectares',
               label: 'Contiguous Asset Area',
-              detail: 'Lugbe project spanning ~6 sq km in Abuja FCT boundary',
+              detail: 'Kuje project spanning ~6 sq km in Abuja FCT boundary',
               icon: <Layers className="w-5 h-5 text-[#D4AF37]" />,
             },
             {
@@ -142,7 +142,7 @@ export default function StatsSection() {
               </span>
               <p className="text-xs text-gray-400 leading-relaxed">
                 Active overburden stripping and raw pegmatite vein extraction at the
-                Lugbe & Central Nigeria operational sectors.
+                Kuje & Central Nigeria operational sectors.
               </p>
             </div>
           </div>

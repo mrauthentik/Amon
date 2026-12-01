@@ -46,7 +46,7 @@ export default function LeadershipSection() {
           >
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-white aspect-[3/4] max-w-sm mx-auto lg:mx-0">
               <img
-                src="/assets/chariman_pic.jpeg"
+                src="/assets/chairman-img.jpeg"
                 alt="Chairman portrait"
                 className="w-full h-full object-cover"
               />
@@ -76,8 +76,23 @@ export default function LeadershipSection() {
               href="#operations"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#1D4ED8] text-white text-[11px] font-bold tracking-widest uppercase hover:bg-[#1E3A8A] transition-colors"
             >
-              Explore Lugbe Project
+              Explore Kuje Project
             </a>
+          </div>
+        </div>
+
+        {/* Project Image */}
+        <div
+          className={`mt-12 sm:mt-16 transition-all duration-700 delay-300 ${
+            visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+          }`}
+        >
+          <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl aspect-[16/9] bg-gray-200 border border-white">
+            <img
+              src="/assets/standing%20(2).jpg"
+              alt="Kuje Project"
+              className="w-full h-full object-cover"
+            />
           </div>
         </div>
       </div>

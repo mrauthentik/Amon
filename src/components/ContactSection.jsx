@@ -104,7 +104,7 @@ export default function ContactSection() {
                 Operational Assets
               </span>
               <p className="text-xs text-gray-300">
-                • <strong>Lugbe Project</strong> (600,000 Ha, Abuja FCT Boundary)
+                • <strong>Kuje Project</strong> (2,500 Hectares approx. 25 sq km, Abuja FCT Boundary)
               </p>
               <p className="text-xs text-gray-300 mt-1">
                 • <strong>Central Nigeria Lithium Belt & Taraba Sites</strong>
@@ -152,7 +152,6 @@ export default function ContactSection() {
                       <input
                         type="text"
                         required
-                        placeholder="e.g. John Doe"
                         value={formData.name}
                         onChange={(e) =>
                           setFormData({ ...formData, name: e.target.value })
@@ -167,7 +166,6 @@ export default function ContactSection() {
                       <input
                         type="email"
                         required
-                        placeholder="john@company.com"
                         value={formData.email}
                         onChange={(e) =>
                           setFormData({ ...formData, email: e.target.value })
@@ -184,7 +182,6 @@ export default function ContactSection() {
                       </label>
                       <input
                         type="text"
-                        placeholder="Company name"
                         value={formData.company}
                         onChange={(e) =>
                           setFormData({ ...formData, company: e.target.value })
@@ -206,7 +203,7 @@ export default function ContactSection() {
                         <option value="Offtake Agreement">Lithium / Mineral Offtake</option>
                         <option value="Investment Opportunity">Universal Investment (ROI)</option>
                         <option value="DLE Technology Collaboration">DLE / Technical Partnership</option>
-                        <option value="Exploration & Drilling">Mine Development / Lugbe</option>
+                        <option value="Exploration & Drilling">Mine Development / Kuje</option>
                         <option value="General Inquiry">General Inquiries</option>
                       </select>
                     </div>
@@ -219,7 +216,6 @@ export default function ContactSection() {
                     <textarea
                       rows={4}
                       required
-                      placeholder="Outline your requirements, target mineral grades, or strategic partnership interest..."
                       value={formData.message}
                       onChange={(e) =>
                         setFormData({ ...formData, message: e.target.value })
