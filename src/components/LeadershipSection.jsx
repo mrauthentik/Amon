@@ -48,7 +48,7 @@ export default function LeadershipSection() {
               <img
                 src="/assets/chairman-img.jpeg"
                 alt="Chairman portrait"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-top"
               />
             </div>
           </div>
@@ -87,11 +87,11 @@ export default function LeadershipSection() {
             visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
           }`}
         >
-          <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl aspect-[16/9] bg-gray-200 border border-white">
+          <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl aspect-[4/3] max-w-3xl mx-auto bg-gray-200 border border-white">
             <img
               src="/assets/standing%20(2).jpg"
               alt="Kuje Project"
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover object-top"
             />
           </div>
         </div>

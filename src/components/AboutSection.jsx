@@ -114,7 +114,7 @@ export default function AboutSection() {
                 <img
                   src="/assets/extracted_p4_1.jpeg"
                   alt="Ecore representatives standing outside a building"
-                  className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
+                  className="w-full h-full object-cover object-top transform hover:scale-105 transition-transform duration-700"
                 />
               </div>
             </div>
@@ -152,7 +152,7 @@ export default function AboutSection() {
                 <img
                   src="/assets/extracted_p2_0.jpeg"
                   alt="Ecore mission"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-top"
                 />
               </div>
             </div>

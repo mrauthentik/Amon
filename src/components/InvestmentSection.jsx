@@ -61,7 +61,7 @@ export default function InvestmentSection() {
               <img
                 src="/assets/standing%20(1).jpg"
                 alt="Ecore investment opportunity"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-top"
               />
             </div>
           </div>
