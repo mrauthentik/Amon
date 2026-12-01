@@ -38,6 +38,13 @@ function App() {
         <LeadershipSection />
         <SustainabilitySection />
         <InvestmentSection />
+        <section className="relative w-full h-[50vh] sm:h-[60vh] overflow-hidden bg-black">
+          <img
+            src="/assets/man.jpeg"
+            alt="Ecore team member"
+            className="w-full h-full object-cover"
+          />
+        </section>
         <SocialResponsibilitySection />
         <ContactSection />
       </main>

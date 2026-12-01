@@ -37,18 +37,10 @@ export default function Navbar() {
         {/* Logo - Reduced size */}
         <a href="#about" className="flex items-center gap-3 group">
           <img
-            src="/assets/ecore_logo_white.png"
+            src="/assets/new-logo.jpeg"
             alt="Ecore Logo"
-            className="h-8 sm:h-9 w-auto object-contain group-hover:scale-105 transition-transform"
+            className="h-9 sm:h-11 w-auto object-contain group-hover:scale-105 transition-transform"
           />
-          <span className="flex flex-col leading-none">
-            <span className="text-[#1D4ED8] font-extrabold text-sm sm:text-base tracking-[0.2em]">
-              ECORE
-            </span>
-            <span className="text-[#D4AF37] font-bold text-[9px] sm:text-[10px] tracking-[0.3em]">
-              LTD
-            </span>
-          </span>
         </a>
 
         {/* Desktop Nav */}

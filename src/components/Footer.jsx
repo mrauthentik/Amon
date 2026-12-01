@@ -9,20 +9,12 @@ export default function Footer() {
           
           {/* Brand Info with Logo */}
           <div className="sm:col-span-2 lg:col-span-5">
-            <a href="#hero" className="inline-flex items-center gap-3 mb-5 sm:mb-6 group">
+            <a href="#about" className="inline-flex items-center mb-5 sm:mb-6 group">
               <img
-                src="/assets/ecore_logo_white.png"
+                src="/assets/new-logo.jpeg"
                 alt="Ecore Logo"
-                className="h-9 sm:h-10 w-auto object-contain group-hover:scale-105 transition-transform"
+                className="h-10 sm:h-12 w-auto object-contain group-hover:scale-105 transition-transform"
               />
-              <span className="flex flex-col leading-none">
-                <span className="text-[#1D4ED8] font-extrabold text-base sm:text-lg tracking-[0.2em]">
-                  ECORE
-                </span>
-                <span className="text-[#D4AF37] font-bold text-[10px] sm:text-xs tracking-[0.3em]">
-                  LTD
-                </span>
-              </span>
             </a>
 
             <p className="text-gray-400 text-xs sm:text-sm leading-relaxed max-w-sm mb-5 sm:mb-6">
