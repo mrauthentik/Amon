@@ -75,7 +75,7 @@ export default function SocialResponsibilitySection() {
             Social Responsibility
           </h2>
           <div
-            className={`space-y-4 text-gray-700 text-xs sm:text-sm md:text-base leading-relaxed transition-all duration-700 delay-150 ${
+            className={`space-y-4 text-gray-700 text-xs sm:text-sm md:text-base lg:text-lg leading-relaxed transition-all duration-700 delay-150 ${
               visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
             }`}
           >
@@ -112,7 +112,7 @@ export default function SocialResponsibilitySection() {
                 </span>
               </div>
               <h3 className="text-base sm:text-lg font-bold text-gray-900 mb-2 sm:mb-3">{pillar.title}</h3>
-              <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
+              <p className="text-xs sm:text-sm lg:text-base text-gray-600 leading-relaxed">
                 {pillar.description}
               </p>
             </div>
@@ -132,7 +132,7 @@ export default function SocialResponsibilitySection() {
               <h3 className="text-lg sm:text-xl font-bold mb-2 sm:mb-3 text-white">
                 Eco-Friendly Processing Plant
               </h3>
-              <p className="text-xs sm:text-sm text-gray-300 leading-relaxed mb-6">
+              <p className="text-xs sm:text-sm lg:text-base text-gray-300 leading-relaxed mb-6">
                 Establishing Nigeria's foremost eco-conscious lithium processing
                 refinery to guarantee high-grade lithium concentrates and steady
                 feedstocks for worldwide battery makers.

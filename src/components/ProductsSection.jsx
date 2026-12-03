@@ -87,7 +87,7 @@ function ProductCard({ product, index, visible }) {
             style={{ backgroundColor: product.accent }}
           />
         </div>
-        <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mt-2 sm:mt-3">
+        <p className="text-gray-600 text-xs sm:text-sm lg:text-base leading-relaxed mt-2 sm:mt-3">
           {product.description}
         </p>
       </div>
@@ -125,11 +125,11 @@ export default function ProductsSection() {
             </h2>
           </div>
           <div
-            className={`max-w-md transition-all duration-700 delay-200 ${
+            className={`max-w-3xl transition-all duration-700 delay-200 ${
               visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
             }`}
           >
-            <p className="text-gray-600 text-xs sm:text-sm leading-relaxed">
+            <p className="text-gray-600 text-xs sm:text-sm leading-relaxed lg:text-lg">
               Ecore offers the best grade of strategic minerals. As the world transitions to a decarbonized future and green energy, the switch to EVs is creating huge market and demand for batteries and for strategic minerals such as lithium, graphite and coal. These are critical minerals available to the global markets in large quantities essential to battery production and other energy needs. We have acquired the exclusive right to develop two proven lithium sites located in the FCT/Nasarawa lithium Belt and Taraba State which hosts globally significant lithium deposit.
             </p>
           </div>
@@ -163,7 +163,7 @@ export default function ProductsSection() {
                 <h3 className="text-2xl sm:text-3xl lg:text-4xl font-black text-white mb-3 sm:mb-4">
                   The Kuje Project
                 </h3>
-                <p className="text-white/70 text-xs sm:text-sm leading-relaxed mb-6 max-w-xl">
+                <p className="text-white/70 text-xs sm:text-sm lg:text-base leading-relaxed mb-6 max-w-xl">
                   Lies within the eastern boundaries of Abuja, Federal Capital Territory. The project spans a contiguous 600,000 hectares (~6 sq km) with distinct near-surface Lithium mineralization scale potential.
                 </p>
 

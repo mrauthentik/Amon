@@ -29,29 +29,29 @@ function App() {
           </div>
         </section>
         <AboutSection />
-        <section className="px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-          <div className="relative max-w-6xl mx-auto h-[40vh] sm:h-[50vh] rounded-3xl overflow-hidden bg-black shadow-2xl">
-            <img
-              src="/assets/extracted_p4_0.jpeg"
-              alt="Ecore operations"
-              className="w-full h-full object-cover"
-            />
-          </div>
-        </section>
         <ProductsSection />
         <LeadershipSection />
         <SustainabilitySection />
         <InvestmentSection />
         <section className="px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-          <div className="relative max-w-6xl mx-auto h-[40vh] sm:h-[50vh] rounded-3xl overflow-hidden bg-black shadow-2xl">
+          <div className="max-w-xl mx-auto">
             <img
               src="/assets/man.jpeg"
               alt="Ecore team member"
-              className="w-full h-full object-cover object-top"
+              className="w-full h-auto rounded-3xl shadow-2xl bg-gray-100"
             />
           </div>
         </section>
         <SocialResponsibilitySection />
+        <section className="px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+          <div className="relative max-w-4xl mx-auto h-[35vh] sm:h-[45vh] rounded-3xl overflow-hidden bg-black shadow-2xl">
+            <img
+              src="/assets/extracted_p5_0.jpeg"
+              alt="Ecore lithium operations"
+              className="w-full h-full object-cover"
+            />
+          </div>
+        </section>
         <ContactSection />
       </main>
       <Footer />

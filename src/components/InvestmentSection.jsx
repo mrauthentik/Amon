@@ -41,7 +41,7 @@ export default function InvestmentSection() {
               visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
             }`}
           >
-            <p className="text-gray-600 text-xs sm:text-[14.5px] leading-relaxed">
+            <p className="text-gray-600 text-xs sm:text-[14.5px] leading-relaxed lg:text-lg">
               Investment in our company have tremendous advantages. We have a well-structured
               business model open to partnerships and investors globally with good return on
               investment (ROI). We secured high grade critical mineral assets to supply the
@@ -103,7 +103,7 @@ export default function InvestmentSection() {
                 {item.highlight}
               </span>
               <h3 className="text-lg sm:text-xl font-bold text-gray-900 mb-2 sm:mb-3">{item.title}</h3>
-              <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{item.desc}</p>
+              <p className="text-xs sm:text-sm lg:text-base text-gray-600 leading-relaxed">{item.desc}</p>
             </div>
           ))}
         </div>

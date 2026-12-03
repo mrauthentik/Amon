@@ -37,7 +37,7 @@ export default function SustainabilitySection() {
             </h2>
 
             <div
-              className={`space-y-4 sm:space-y-5 text-gray-700 text-xs sm:text-sm md:text-base leading-relaxed transition-all duration-700 delay-150 ${
+              className={`space-y-4 sm:space-y-5 text-gray-700 text-xs sm:text-sm md:text-base lg:text-lg leading-relaxed transition-all duration-700 delay-150 ${
                 visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
               }`}
             >

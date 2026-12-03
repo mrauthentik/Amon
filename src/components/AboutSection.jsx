@@ -50,7 +50,7 @@ export default function AboutSection() {
               visible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-8'
             }`}
           >
-            <div className="space-y-4 text-gray-700 text-xs sm:text-[14.5px] leading-relaxed max-w-md">
+            <div className="space-y-4 text-gray-700 text-xs sm:text-[14.5px] leading-relaxed lg:text-lg max-w-md">
               <p>
                 Ecore is a strategic mineral company registered with the Corporate Affairs
                 Commission (CAC) and a member of solid mineral producers. Headquartered in
@@ -132,7 +132,7 @@ export default function AboutSection() {
           </h2>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-7">
-              <div className="space-y-4 text-gray-700 text-xs sm:text-[14.5px] leading-relaxed">
+              <div className="space-y-4 text-gray-700 text-xs sm:text-[14.5px] leading-relaxed lg:text-lg">
                 <p>
                   Ecore plan to process and supply high-purity Lithium concentrates or
                   battery grade compounds to fuel the global electric vehicle (EV) and energy
@@ -170,7 +170,7 @@ export default function AboutSection() {
           </h2>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             <div className="lg:col-span-7">
-              <div className="space-y-4 text-gray-700 text-xs sm:text-[14.5px] leading-relaxed">
+              <div className="space-y-4 text-gray-700 text-xs sm:text-[14.5px] leading-relaxed lg:text-lg">
                 <p>
                   To be the leading supplier of processed critical solid materials for
                   global production of batteries and storage products. The company is
@@ -189,6 +189,15 @@ export default function AboutSection() {
                   our partner DAROO limited to develop Kuje project for the production of
                   lithium concentrates for global market.
                 </p>
+              </div>
+            </div>
+            <div className="lg:col-span-5">
+              <div className="rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl aspect-[4/3] bg-gray-200 border border-white">
+                <img
+                  src="/assets/extracted_p4_0.jpeg"
+                  alt="Ecore vision"
+                  className="w-full h-full object-cover object-top"
+                />
               </div>
             </div>
           </div>

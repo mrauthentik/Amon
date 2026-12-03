@@ -59,12 +59,12 @@ export default function LeadershipSection() {
               visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
             }`}
           >
-            <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mb-6 max-w-xl">
+            <p className="text-gray-600 text-xs sm:text-sm leading-relaxed lg:text-lg mb-6 max-w-xl">
               Our management team has skill set and wealth of experience in project
               development and execution. Ecore vision remain to be a responsible strategic
               mineral explore and developer within the region of West Africa.
             </p>
-            <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mb-6 max-w-xl">
+            <p className="text-gray-600 text-xs sm:text-sm leading-relaxed lg:text-lg mb-6 max-w-xl">
               Ecore and Daroo Ltd have established a working relationship to collaborate
               in exploration of critical solid minerals, development of mines, lithium
               processing plant in Nigeria. Daroo Ltd is solid mineral company with

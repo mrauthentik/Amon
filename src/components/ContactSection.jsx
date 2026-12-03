@@ -30,7 +30,7 @@ export default function ContactSection() {
               Contact
             </h2>
 
-            <p className="text-gray-600 text-xs sm:text-sm leading-relaxed mb-8 sm:mb-10">
+            <p className="text-gray-600 text-xs sm:text-sm leading-relaxed lg:text-lg mb-8 sm:mb-10">
               Whether you are an international battery manufacturer looking for lithium
               concentrate offtake, an institutional mining investor, or a technology partner,
               our executive team in Abuja is ready to engage.
@@ -103,10 +103,10 @@ export default function ContactSection() {
               <span className="text-[9px] sm:text-[10px] font-bold text-[#D4AF37] uppercase tracking-widest block mb-2">
                 Operational Assets
               </span>
-              <p className="text-xs text-gray-300">
+              <p className="text-xs lg:text-sm text-gray-300">
                 • <strong>Kuje Project</strong> (2,500 Hectares approx. 25 sq km, Abuja FCT Boundary)
               </p>
-              <p className="text-xs text-gray-300 mt-1">
+              <p className="text-xs lg:text-sm text-gray-300 mt-1">
                 • <strong>Central Nigeria Lithium Belt & Taraba Sites</strong>
               </p>
             </div>
@@ -119,7 +119,7 @@ export default function ContactSection() {
                 <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-1.5 sm:mb-2">
                   Initiate Mineral Inquiry
                 </h3>
-                <p className="text-xs sm:text-sm text-gray-600">
+                <p className="text-xs sm:text-sm lg:text-base text-gray-600">
                   Fill out the parameters below to book a consultation or receive technical assay data.
                 </p>
               </div>
@@ -132,7 +132,7 @@ export default function ContactSection() {
                   <h4 className="text-lg sm:text-xl font-bold text-gray-900 mb-2">
                     Inquiry Received
                   </h4>
-                  <p className="text-xs sm:text-sm text-gray-600 mb-6 max-w-md mx-auto leading-relaxed">
+                  <p className="text-xs sm:text-sm lg:text-base text-gray-600 mb-6 max-w-md mx-auto leading-relaxed">
                     Thank you for reaching out to Ecore Ltd. Our executive mineral desk will review your inquiry and follow up within 24 business hours.
                   </p>
                   <button
