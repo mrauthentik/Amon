@@ -164,13 +164,13 @@ export default function ProductsSection() {
                   The Kuje Project
                 </h3>
                 <p className="text-white/70 text-xs sm:text-sm lg:text-base leading-relaxed mb-6 max-w-xl">
-                  Lies within the eastern boundaries of Abuja, Federal Capital Territory. The project spans a contiguous 600,000 hectares (~6 sq km) with distinct near-surface Lithium mineralization scale potential.
+                  Lies within the eastern boundaries of Abuja, Federal Capital Territory. The project spans approximately 2,500 hectares (~25 sq km) with distinct near-surface Lithium mineralization scale potential.
                 </p>
 
                 {/* Responsive Stats */}
                 <div className="grid grid-cols-3 gap-4 sm:flex sm:items-center sm:gap-8 pt-4 border-t border-white/10">
                   <div>
-                    <p className="text-xl sm:text-2xl font-black text-white">600K</p>
+                    <p className="text-xl sm:text-2xl font-black text-white">2.5K</p>
                     <p className="text-white/40 text-[10px] sm:text-xs uppercase tracking-widest">Hectares</p>
                   </div>
                   <div className="hidden sm:block w-px h-8 bg-white/20" />

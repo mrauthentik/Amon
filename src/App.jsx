@@ -51,10 +51,10 @@ function App() {
               className="w-full h-full object-cover object-top"
             />
             <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent p-5 sm:p-6">
-              <p className="text-white text-sm sm:text-base font-bold tracking-wide">
+              <p className="text-white text-base sm:text-lg font-bold tracking-wide">
                 Alhaji Liman
               </p>
-              <p className="text-[#D4AF37] text-[10px] sm:text-xs font-semibold uppercase tracking-[0.2em] mt-0.5">
+              <p className="text-[#D4AF37] text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] mt-1">
                 MD Daroo
               </p>
             </div>
