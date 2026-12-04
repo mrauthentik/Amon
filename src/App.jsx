@@ -46,10 +46,18 @@ function App() {
         <section className="px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
           <div className="relative max-w-4xl mx-auto h-[35vh] sm:h-[45vh] rounded-3xl overflow-hidden bg-black shadow-2xl">
             <img
-              src="/assets/extracted_p5_0.jpeg"
-              alt="Ecore lithium operations"
-              className="w-full h-full object-cover"
+              src="/assets/alhaji.jpeg"
+              alt="Alhaji Liman"
+              className="w-full h-full object-cover object-top"
             />
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent p-5 sm:p-6">
+              <p className="text-white text-sm sm:text-base font-bold tracking-wide">
+                Alhaji Liman
+              </p>
+              <p className="text-[#D4AF37] text-[10px] sm:text-xs font-semibold uppercase tracking-[0.2em] mt-0.5">
+                MD Daroo
+              </p>
+            </div>
           </div>
         </section>
         <ContactSection />

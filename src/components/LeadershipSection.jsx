@@ -47,9 +47,17 @@ export default function LeadershipSection() {
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-white aspect-[3/4] max-w-sm mx-auto lg:mx-0">
               <img
                 src="/assets/chairman-img.jpeg"
-                alt="Chairman portrait"
+                alt="Chief Frank Okoye"
                 className="w-full h-full object-cover object-top"
               />
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent p-5 sm:p-6">
+                <p className="text-white text-sm sm:text-base font-bold tracking-wide">
+                  Chief Frank Okoye
+                </p>
+                <p className="text-[#D4AF37] text-[10px] sm:text-xs font-semibold uppercase tracking-[0.2em] mt-0.5">
+                  CEO
+                </p>
+              </div>
             </div>
           </div>
 

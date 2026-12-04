@@ -11,7 +11,7 @@ export default function Footer() {
           <div className="sm:col-span-2 lg:col-span-5">
             <a href="#about" className="inline-flex items-center mb-5 sm:mb-6 group">
               <img
-                src="/assets/new-logo.png"
+                src="/assets/new-logo2.jpeg"
                 alt="Ecore Logo"
                 className="h-16 sm:h-20 w-auto object-contain group-hover:scale-105 transition-transform"
               />

@@ -37,7 +37,7 @@ export default function Navbar() {
         {/* Logo - Reduced size */}
         <a href="#about" className="flex items-center gap-3 group">
           <img
-            src="/assets/new-logo.png"
+            src="/assets/new-logo2.jpeg"
             alt="Ecore Logo"
             className="h-14 sm:h-16 w-auto object-contain group-hover:scale-105 transition-transform"
           />
