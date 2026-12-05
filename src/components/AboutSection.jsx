@@ -20,7 +20,7 @@ export default function AboutSection() {
     <section
       id="about"
       ref={ref}
-      className="relative py-16 sm:py-24 lg:py-32 overflow-hidden bg-[#faf8f2]"
+      className="relative py-10 sm:py-14 lg:py-20 overflow-hidden bg-[#faf8f2]"
     >
       {/* Soft gold & blue ambient glows */}
       <div className="absolute top-10 left-1/3 w-[350px] sm:w-[500px] h-[350px] sm:h-[500px] bg-[#D4AF37]/10 rounded-full blur-[100px] sm:blur-[140px] pointer-events-none" />
@@ -122,7 +122,7 @@ export default function AboutSection() {
         </div>
 
         {/* MISSION */}
-        <div className="mt-16 sm:mt-24 pt-12 sm:pt-16 border-t border-gray-200">
+        <div className="mt-10 sm:mt-14 pt-8 sm:pt-10 border-t border-gray-200">
           <h2
             className={`text-4xl sm:text-6xl md:text-7xl font-black uppercase text-[#1D4ED8] leading-[1.05] tracking-tight mb-6 sm:mb-8 transition-all duration-700 ${
               visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
@@ -160,7 +160,7 @@ export default function AboutSection() {
         </div>
 
         {/* VISION */}
-        <div className="mt-16 sm:mt-24 pt-12 sm:pt-16 border-t border-gray-200">
+        <div className="mt-10 sm:mt-14 pt-8 sm:pt-10 border-t border-gray-200">
           <h2
             className={`text-4xl sm:text-6xl md:text-7xl font-black uppercase text-[#1D4ED8] leading-[1.05] tracking-tight mb-6 sm:mb-8 transition-all duration-700 ${
               visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'

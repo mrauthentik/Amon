@@ -19,7 +19,7 @@ export default function LeadershipSection() {
     <section
       id="leadership"
       ref={ref}
-      className="py-16 sm:py-24 lg:py-32 bg-[#faf8f2] relative overflow-hidden"
+      className="py-10 sm:py-14 lg:py-20 bg-[#faf8f2] relative overflow-hidden"
     >
       {/* Background glow accents */}
       <div className="absolute top-1/2 left-0 w-[350px] sm:w-[500px] h-[350px] sm:h-[500px] bg-[#D4AF37]/10 rounded-full blur-[100px] sm:blur-[140px] pointer-events-none" />
@@ -44,17 +44,19 @@ export default function LeadershipSection() {
               visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
             }`}
           >
-            <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-white aspect-[3/4] max-w-sm mx-auto lg:mx-0">
-              <img
-                src="/assets/chairman-img.jpeg"
-                alt="Chief Frank Okoye"
-                className="w-full h-full object-cover object-top"
-              />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent p-5 sm:p-6">
-                <p className="text-white text-base sm:text-lg font-bold tracking-wide">
+            <div className="max-w-sm mx-auto lg:mx-0">
+              <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border border-white aspect-[3/4]">
+                <img
+                  src="/assets/chairman-img.jpeg"
+                  alt="Chief Frank Okoye"
+                  className="w-full h-full object-cover object-top"
+                />
+              </div>
+              <div className="mt-4 text-center lg:text-left">
+                <p className="text-gray-900 text-base sm:text-lg font-bold tracking-wide">
                   Chief Frank Okoye
                 </p>
-                <p className="text-[#D4AF37] text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] mt-1">
+                <p className="text-[#B8941F] text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] mt-1">
                   CEO
                 </p>
               </div>

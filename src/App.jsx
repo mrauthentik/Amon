@@ -33,7 +33,7 @@ function App() {
         <LeadershipSection />
         <SustainabilitySection />
         <InvestmentSection />
-        <section className="px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+        <section className="px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
           <div className="max-w-xl mx-auto">
             <img
               src="/assets/man.jpeg"
@@ -43,18 +43,20 @@ function App() {
           </div>
         </section>
         <SocialResponsibilitySection />
-        <section className="px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-          <div className="relative max-w-4xl mx-auto h-[35vh] sm:h-[45vh] rounded-3xl overflow-hidden bg-black shadow-2xl">
-            <img
-              src="/assets/alhaji.jpeg"
-              alt="Alhaji Liman"
-              className="w-full h-full object-cover object-top"
-            />
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent p-5 sm:p-6">
-              <p className="text-white text-base sm:text-lg font-bold tracking-wide">
+        <section className="px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+          <div className="max-w-4xl mx-auto">
+            <div className="relative h-[35vh] sm:h-[45vh] rounded-3xl overflow-hidden bg-black shadow-2xl">
+              <img
+                src="/assets/alhaji.jpeg"
+                alt="Alhaji Liman"
+                className="w-full h-full object-cover object-top"
+              />
+            </div>
+            <div className="mt-4 sm:mt-5">
+              <p className="text-gray-900 text-base sm:text-lg font-bold tracking-wide">
                 Alhaji Liman
               </p>
-              <p className="text-[#D4AF37] text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] mt-1">
+              <p className="text-[#B8941F] text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] mt-1">
                 MD Daroo
               </p>
             </div>

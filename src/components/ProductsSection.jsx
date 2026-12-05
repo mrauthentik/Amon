@@ -111,7 +111,7 @@ export default function ProductsSection() {
   }, [])
 
   return (
-    <section id="products" ref={ref} className="py-16 sm:py-24 lg:py-32 bg-white">
+    <section id="products" ref={ref} className="py-10 sm:py-14 lg:py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="flex flex-col gap-6 sm:gap-8 mb-12 sm:mb-16">

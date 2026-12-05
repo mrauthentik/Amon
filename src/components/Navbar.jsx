@@ -29,7 +29,7 @@ export default function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-black/90 backdrop-blur-md shadow-lg py-2.5 sm:py-3'
+          ? 'bg-white/95 backdrop-blur-md shadow-lg py-2.5 sm:py-3'
           : 'bg-gradient-to-b from-black/80 via-black/40 to-transparent py-3 sm:py-4'
       }`}
     >
@@ -49,7 +49,9 @@ export default function Navbar() {
             <a
               key={link.label}
               href={link.href}
-              className="text-[11px] xl:text-xs font-medium uppercase tracking-wider text-white/80 hover:text-white transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-[#D4AF37] after:transition-all after:duration-300 hover:after:w-full"
+              className={`text-[11px] xl:text-xs font-medium uppercase tracking-wider transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-[#D4AF37] after:transition-all after:duration-300 hover:after:w-full ${
+                scrolled ? 'text-gray-600 hover:text-gray-900' : 'text-white/80 hover:text-white'
+              }`}
             >
               {link.label}
             </a>
@@ -58,7 +60,9 @@ export default function Navbar() {
 
         {/* Mobile Hamburger Button */}
         <button
-          className="lg:hidden p-2 text-white hover:text-[#D4AF37] transition-colors focus:outline-none"
+          className={`lg:hidden p-2 transition-colors focus:outline-none ${
+            scrolled ? 'text-gray-700 hover:text-black' : 'text-white hover:text-[#D4AF37]'
+          }`}
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label={menuOpen ? 'Close menu' : 'Open menu'}
         >

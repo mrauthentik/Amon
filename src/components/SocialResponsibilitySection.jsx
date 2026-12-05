@@ -58,7 +58,7 @@ export default function SocialResponsibilitySection() {
     <section
       id="social-responsibility"
       ref={ref}
-      className="py-16 sm:py-24 lg:py-32 bg-[#faf8f2] relative overflow-hidden"
+      className="py-10 sm:py-14 lg:py-20 bg-[#faf8f2] relative overflow-hidden"
     >
       {/* Subtle ambient background glow */}
       <div className="absolute top-0 right-1/3 w-[350px] sm:w-[600px] h-[350px] sm:h-[600px] bg-[#D4AF37]/10 rounded-full blur-[100px] sm:blur-[140px] pointer-events-none" />
