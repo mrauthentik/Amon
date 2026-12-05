@@ -111,10 +111,10 @@ export default function ProductsSection() {
   }, [])
 
   return (
-    <section id="products" ref={ref} className="py-10 sm:py-14 lg:py-20 bg-white">
+    <section id="products" ref={ref} className="py-6 sm:py-10 lg:py-14 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
-        <div className="flex flex-col gap-6 sm:gap-8 mb-12 sm:mb-16">
+        <div className="flex flex-col gap-6 sm:gap-8 mb-6 sm:mb-10">
           <div
             className={`transition-all duration-700 ${
               visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
@@ -144,7 +144,7 @@ export default function ProductsSection() {
 
         {/* Kuje Project Feature */}
         <div
-          className={`mt-12 sm:mt-16 relative rounded-2xl sm:rounded-3xl overflow-hidden transition-all duration-700 delay-300 ${
+          className={`mt-8 sm:mt-12 relative rounded-2xl sm:rounded-3xl overflow-hidden transition-all duration-700 delay-300 ${
             visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
           }`}
         >

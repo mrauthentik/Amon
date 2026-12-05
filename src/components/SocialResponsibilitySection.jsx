@@ -58,7 +58,7 @@ export default function SocialResponsibilitySection() {
     <section
       id="social-responsibility"
       ref={ref}
-      className="py-10 sm:py-14 lg:py-20 bg-[#faf8f2] relative overflow-hidden"
+      className="py-6 sm:py-10 lg:py-14 bg-[#faf8f2] relative overflow-hidden"
     >
       {/* Subtle ambient background glow */}
       <div className="absolute top-0 right-1/3 w-[350px] sm:w-[600px] h-[350px] sm:h-[600px] bg-[#D4AF37]/10 rounded-full blur-[100px] sm:blur-[140px] pointer-events-none" />
@@ -66,7 +66,7 @@ export default function SocialResponsibilitySection() {
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="max-w-4xl mb-12 sm:mb-16">
+        <div className="max-w-4xl mb-6 sm:mb-10">
           <h2
             className={`text-4xl sm:text-6xl md:text-7xl font-black uppercase text-[#1D4ED8] tracking-tight leading-[1.05] mb-6 sm:mb-8 transition-all duration-700 ${
               visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'

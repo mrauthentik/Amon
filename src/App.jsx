@@ -33,7 +33,7 @@ function App() {
         <LeadershipSection />
         <SustainabilitySection />
         <InvestmentSection />
-        <section className="px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+        <section className="px-4 sm:px-6 lg:px-8 py-2 sm:py-4">
           <div className="max-w-xl mx-auto">
             <img
               src="/assets/man.jpeg"
@@ -43,7 +43,7 @@ function App() {
           </div>
         </section>
         <SocialResponsibilitySection />
-        <section className="px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+        <section className="px-4 sm:px-6 lg:px-8 py-2 sm:py-4">
           <div className="max-w-4xl mx-auto">
             <div className="relative h-[35vh] sm:h-[45vh] rounded-3xl overflow-hidden bg-black shadow-2xl">
               <img

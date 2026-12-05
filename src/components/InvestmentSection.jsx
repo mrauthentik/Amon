@@ -20,7 +20,7 @@ export default function InvestmentSection() {
     <section
       id="investment"
       ref={ref}
-      className="py-10 sm:py-14 lg:py-20 bg-[#faf8f2] relative overflow-hidden"
+      className="py-6 sm:py-10 lg:py-14 bg-[#faf8f2] relative overflow-hidden"
     >
       {/* Background glow accents */}
       <div className="absolute top-1/2 left-0 w-[350px] sm:w-[500px] h-[350px] sm:h-[500px] bg-[#D4AF37]/10 rounded-full blur-[100px] sm:blur-[140px] pointer-events-none" />
@@ -28,14 +28,14 @@ export default function InvestmentSection() {
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Top Header */}
-        <div className="mb-12 sm:mb-16">
+        <div className="mb-6 sm:mb-10">
           <h2 className="text-4xl sm:text-6xl md:text-7xl font-black uppercase text-[#1D4ED8] tracking-tight leading-[1.05] max-w-4xl">
             Universal Investment Opportunity
           </h2>
         </div>
 
         {/* Intro text + Image */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-12 sm:mb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center mb-6 sm:mb-10">
           <div
             className={`lg:col-span-7 transition-all duration-700 delay-150 ${
               visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'

@@ -118,7 +118,7 @@ export default function StatsSection() {
         </div>
 
         {/* Machinery & Field Sites Gallery Showcase */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12 sm:mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6 sm:mb-10">
           {/* Card 1: Shantui Excavator */}
           <div
             className={`group relative rounded-2xl sm:rounded-3xl overflow-hidden bg-white/[0.04] border border-white/10 transition-all duration-700 hover:border-white/30 ${

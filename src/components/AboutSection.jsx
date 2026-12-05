@@ -20,7 +20,7 @@ export default function AboutSection() {
     <section
       id="about"
       ref={ref}
-      className="relative py-10 sm:py-14 lg:py-20 overflow-hidden bg-[#faf8f2]"
+      className="relative py-6 sm:py-10 lg:py-14 overflow-hidden bg-[#faf8f2]"
     >
       {/* Soft gold & blue ambient glows */}
       <div className="absolute top-10 left-1/3 w-[350px] sm:w-[500px] h-[350px] sm:h-[500px] bg-[#D4AF37]/10 rounded-full blur-[100px] sm:blur-[140px] pointer-events-none" />
@@ -29,7 +29,7 @@ export default function AboutSection() {
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* ABOUT US */}
-        <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-6 sm:gap-8 mb-12 sm:mb-16">
+        <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-6 sm:gap-8 mb-6 sm:mb-10">
           <div className="max-w-2xl">
             <h2
               className={`text-4xl sm:text-6xl md:text-7xl lg:text-[72px] font-black uppercase text-[#1D4ED8] leading-[1.05] tracking-tight transition-all duration-700 ${
@@ -43,7 +43,7 @@ export default function AboutSection() {
         </div>
 
         {/* Content & Image Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
           {/* Left Column: About text */}
           <div
             className={`lg:col-span-5 transition-all duration-700 delay-100 ${
@@ -122,7 +122,7 @@ export default function AboutSection() {
         </div>
 
         {/* MISSION */}
-        <div className="mt-10 sm:mt-14 pt-8 sm:pt-10 border-t border-gray-200">
+        <div className="mt-8 sm:mt-12 pt-6 sm:pt-8 border-t border-gray-200">
           <h2
             className={`text-4xl sm:text-6xl md:text-7xl font-black uppercase text-[#1D4ED8] leading-[1.05] tracking-tight mb-6 sm:mb-8 transition-all duration-700 ${
               visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
@@ -130,7 +130,7 @@ export default function AboutSection() {
           >
             Mission
           </h2>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
             <div className="lg:col-span-7">
               <div className="space-y-4 text-gray-700 text-xs sm:text-[14.5px] leading-relaxed lg:text-lg">
                 <p>
@@ -160,7 +160,7 @@ export default function AboutSection() {
         </div>
 
         {/* VISION */}
-        <div className="mt-10 sm:mt-14 pt-8 sm:pt-10 border-t border-gray-200">
+        <div className="mt-8 sm:mt-12 pt-6 sm:pt-8 border-t border-gray-200">
           <h2
             className={`text-4xl sm:text-6xl md:text-7xl font-black uppercase text-[#1D4ED8] leading-[1.05] tracking-tight mb-6 sm:mb-8 transition-all duration-700 ${
               visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
@@ -168,7 +168,7 @@ export default function AboutSection() {
           >
             Vision
           </h2>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
             <div className="lg:col-span-7">
               <div className="space-y-4 text-gray-700 text-xs sm:text-[14.5px] leading-relaxed lg:text-lg">
                 <p>
